@@ -1,5 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="32" fill="#351C2B"/>
-  <circle cx="32" cy="32" r="26" fill="none" stroke="#C99B91" stroke-width="1.5"/>
-  <text x="32" y="43" text-anchor="middle" fill="#FAF7F4" font-family="Georgia,serif" font-size="36">A</text>
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Asees geometric A mark</title>
+  <g>
+    <path
+      fill="#102747"
+      d="M18 430 207 48c16-32 58-34 77-2l116 187-91 17-57-99L18 430Z"
+    />
+    <path
+      fill="#102747"
+      d="m350 326 91-18 65 122H399Z"
+    />
+    <path
+      fill="#2F80C9"
+      d="M42 438c105-91 255-151 448-171-157 43-303 111-407 184Z"
+    />
+  </g>
 </svg>
